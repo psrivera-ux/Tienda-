@@ -1,0 +1,32 @@
+.categorias {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.categorias h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.contenedor-categorias {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.categoria {
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  min-width: 150px;
+  text-align: center;
+}
+
+/* Colores pastel */
+.comida { background-color: #ffb6b9; }
+.juguetes { background-color: #f8c291; }
+.cuidado { background-color: #b8e994; }
+.moda { background-color: #82ccdd; }

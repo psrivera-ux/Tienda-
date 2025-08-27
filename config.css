@@ -1,0 +1,12 @@
+/* Variables y estilos generales */
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+h2, h3 {
+  font-family: 'Rubik Bubbles', cursive;
+}

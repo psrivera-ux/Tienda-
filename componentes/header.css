@@ -1,0 +1,21 @@
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h2 {
+  font-size: 300x;
+  color: #63c2f1;
+}
+
+header .saludo {
+  font-family: 'Rubik Bubbles', cursive;
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+header .intro {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 10px auto 0;
+}
